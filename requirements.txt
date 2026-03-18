@@ -5,7 +5,9 @@ python-multipart==0.0.9
 opencv-python-headless==4.9.0.80
 torch==2.2.0+cpu
 torchvision==0.17.0+cpu
-langchain==0.1.9
-langchain-openai==0.0.6
+langchain==0.2.16
+langchain-core==0.2.38
+langchain-google-genai==1.0.10
 pydantic==2.6.1
 pillow==10.2.0
+tenacity==8.2.3
